@@ -1,0 +1,725 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1292,
+          44.8513
+        ]
+      },
+      "properties": {
+        "callsign": "BIO11   ",
+        "altitude": 1920.24,
+        "velocity": 67.41,
+        "heading": 88.69
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.638,
+          44.8903
+        ]
+      },
+      "properties": {
+        "callsign": "WMT504  ",
+        "altitude": 12085.32,
+        "velocity": 233.56,
+        "heading": 73.36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2249,
+          45.0184
+        ]
+      },
+      "properties": {
+        "callsign": "TVF66RU ",
+        "altitude": 11475.72,
+        "velocity": 236,
+        "heading": 123.17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2225,
+          44.8837
+        ]
+      },
+      "properties": {
+        "callsign": "EWG4YK  ",
+        "altitude": 11460.48,
+        "velocity": 226.44,
+        "heading": 236.02
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0252,
+          44.1652
+        ]
+      },
+      "properties": {
+        "callsign": "SEH9DG  ",
+        "altitude": 11795.76,
+        "velocity": 223.08,
+        "heading": 307.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7307,
+          44.7247
+        ]
+      },
+      "properties": {
+        "callsign": "EDW360  ",
+        "altitude": 11475.72,
+        "velocity": 241.13,
+        "heading": 123.69
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.224,
+          44.6206
+        ]
+      },
+      "properties": {
+        "callsign": "TVF3709 ",
+        "altitude": 11780.52,
+        "velocity": 222.42,
+        "heading": 282.56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4232,
+          45.0768
+        ]
+      },
+      "properties": {
+        "callsign": "DLH6YM  ",
+        "altitude": 10546.08,
+        "velocity": 232.71,
+        "heading": 355.56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0553,
+          44.4672
+        ]
+      },
+      "properties": {
+        "callsign": "EZS71AL ",
+        "altitude": 11178.54,
+        "velocity": 228.32,
+        "heading": 298.24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6053,
+          44.7086
+        ]
+      },
+      "properties": {
+        "callsign": "IOZZJ   ",
+        "altitude": 922.02,
+        "velocity": 41.57,
+        "heading": 12.14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0055,
+          44.4824
+        ]
+      },
+      "properties": {
+        "callsign": "DRAG160 ",
+        "altitude": 861.06,
+        "velocity": 69.13,
+        "heading": 255.34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0313,
+          44.8606
+        ]
+      },
+      "properties": {
+        "callsign": "IE567   ",
+        "altitude": 800.1,
+        "velocity": 51.88,
+        "heading": 120.38
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5388,
+          43.9244
+        ]
+      },
+      "properties": {
+        "callsign": "VOLPE520",
+        "altitude": 853.44,
+        "velocity": 26.93,
+        "heading": 6.58
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7956,
+          43.9273
+        ]
+      },
+      "properties": {
+        "callsign": "BEL7YC  ",
+        "altitude": 4381.5,
+        "velocity": 182.22,
+        "heading": 323.03
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7807,
+          43.7714
+        ]
+      },
+      "properties": {
+        "callsign": "SAS1698 ",
+        "altitude": 11788.14,
+        "velocity": 228.68,
+        "heading": 343.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1737,
+          44.957
+        ]
+      },
+      "properties": {
+        "callsign": "FDB19Q  ",
+        "altitude": 4754.88,
+        "velocity": 178.26,
+        "heading": 327.73
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2939,
+          44.7662
+        ]
+      },
+      "properties": {
+        "callsign": "RYR7DX  ",
+        "altitude": 6156.96,
+        "velocity": 170.39,
+        "heading": 37.15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3406,
+          44.1017
+        ]
+      },
+      "properties": {
+        "callsign": "IOZZQ   ",
+        "altitude": 678.18,
+        "velocity": 44.56,
+        "heading": 121.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8823,
+          44.3959
+        ]
+      },
+      "properties": {
+        "callsign": "ITY1466 ",
+        "altitude": 8420.1,
+        "velocity": 228.5,
+        "heading": 173.15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5526,
+          44.4375
+        ]
+      },
+      "properties": {
+        "callsign": "AFR58YH ",
+        "altitude": 960.12,
+        "velocity": 114.03,
+        "heading": 311.89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7132,
+          43.9364
+        ]
+      },
+      "properties": {
+        "callsign": "VLG15ET ",
+        "altitude": 3093.72,
+        "velocity": 141.27,
+        "heading": 150.07
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0696,
+          44.6194
+        ]
+      },
+      "properties": {
+        "callsign": "AEA1082 ",
+        "altitude": 11483.34,
+        "velocity": 228.33,
+        "heading": 255.65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9355,
+          44.9768
+        ]
+      },
+      "properties": {
+        "callsign": "EZY32HG ",
+        "altitude": 11765.28,
+        "velocity": 219,
+        "heading": 342.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.639,
+          43.865
+        ]
+      },
+      "properties": {
+        "callsign": "EZS1139 ",
+        "altitude": 10896.6,
+        "velocity": 242.33,
+        "heading": 163.22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1136,
+          44.1819
+        ]
+      },
+      "properties": {
+        "callsign": "IOZZR   ",
+        "altitude": 259.08,
+        "velocity": 31.7,
+        "heading": 221.71
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3566,
+          44.2133
+        ]
+      },
+      "properties": {
+        "callsign": "KLM34T  ",
+        "altitude": 5768.34,
+        "velocity": 199.61,
+        "heading": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9158,
+          44.2877
+        ]
+      },
+      "properties": {
+        "callsign": "IHBCR   ",
+        "altitude": 868.68,
+        "velocity": 48.31,
+        "heading": 172.04
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9996,
+          44.5645
+        ]
+      },
+      "properties": {
+        "callsign": "RYR63JJ ",
+        "altitude": 11468.1,
+        "velocity": 230.35,
+        "heading": 157.27
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9568,
+          44.5535
+        ]
+      },
+      "properties": {
+        "callsign": "ITY2045 ",
+        "altitude": 7315.2,
+        "velocity": 245.36,
+        "heading": 151.72
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2689,
+          43.7019
+        ]
+      },
+      "properties": {
+        "callsign": "N819BC  ",
+        "altitude": 12687.3,
+        "velocity": 251.76,
+        "heading": 135.99
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0599,
+          44.1434
+        ]
+      },
+      "properties": {
+        "callsign": "ITY641  ",
+        "altitude": 11384.28,
+        "velocity": 239.62,
+        "heading": 168.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7828,
+          44.0825
+        ]
+      },
+      "properties": {
+        "callsign": "PSAGA   ",
+        "altitude": 8755.38,
+        "velocity": 235.37,
+        "heading": 350.31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1493,
+          44.6226
+        ]
+      },
+      "properties": {
+        "callsign": "OHDTC   ",
+        "altitude": 518.16,
+        "velocity": 53.84,
+        "heading": 26.08
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.731,
+          44.3404
+        ]
+      },
+      "properties": {
+        "callsign": "VJH313  ",
+        "altitude": 12687.3,
+        "velocity": 220.57,
+        "heading": 99.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2441,
+          44.1273
+        ]
+      },
+      "properties": {
+        "callsign": "ITY318  ",
+        "altitude": 11178.54,
+        "velocity": 224.16,
+        "heading": 321.71
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4832,
+          44.9718
+        ]
+      },
+      "properties": {
+        "callsign": "SAS63Z  ",
+        "altitude": 2857.5,
+        "velocity": 124.12,
+        "heading": 240.99
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3431,
+          44.8428
+        ]
+      },
+      "properties": {
+        "callsign": "AEZ47LG ",
+        "altitude": 4107.18,
+        "velocity": 141.41,
+        "heading": 355.41
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5824,
+          44.9797
+        ]
+      },
+      "properties": {
+        "callsign": "EJU167Q ",
+        "altitude": 9494.52,
+        "velocity": 214.68,
+        "heading": 133.64
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6116,
+          44.3171
+        ]
+      },
+      "properties": {
+        "callsign": "RYR31SR ",
+        "altitude": 3482.34,
+        "velocity": 129.54,
+        "heading": 291.67
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5964,
+          44.8443
+        ]
+      },
+      "properties": {
+        "callsign": "RYR4HD  ",
+        "altitude": 11460.48,
+        "velocity": 234.1,
+        "heading": 176.09
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3292,
+          44.3964
+        ]
+      },
+      "properties": {
+        "callsign": "HBZLT   ",
+        "altitude": 2186.94,
+        "velocity": 64.58,
+        "heading": 149.35
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0624,
+          44.6481
+        ]
+      },
+      "properties": {
+        "callsign": "RYR3662 ",
+        "altitude": 8724.9,
+        "velocity": 212.59,
+        "heading": 278.21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.663,
+          44.1013
+        ]
+      },
+      "properties": {
+        "callsign": "ITY1288 ",
+        "altitude": 9357.36,
+        "velocity": 233.8,
+        "heading": 289.27
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8618,
+          44.1316
+        ]
+      },
+      "properties": {
+        "callsign": "SEH3XP  ",
+        "altitude": 12092.94,
+        "velocity": 236.11,
+        "heading": 135.79
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9138,
+          44.5113
+        ]
+      },
+      "properties": {
+        "callsign": "EJU349F ",
+        "altitude": 10035.54,
+        "velocity": 234.33,
+        "heading": 148.65
+      }
+    }
+  ]
+}
